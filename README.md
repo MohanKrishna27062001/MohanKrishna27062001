@@ -6,7 +6,7 @@ I build secure APIs, event-driven systems and production platforms where correct
 - 🔭 Full Stack Developer at **Humanitarian AI**. I shipped *Project Ledger*, now used by 13 teams in production
 - 🎓 MS in Computer Science, Kennesaw State University (4.0 GPA)
 - 🏆 1st Place, Capgemini AI Hackathon 2026
-- 💼 Open to backend and full-stack SWE roles
+- 💼 Open to backend and full-stack SWE roles · open to relocation
 
 ## 🌐 Socials:
 
